@@ -13,7 +13,7 @@ O projeto foi migrado com sucesso da Google Cloud para a **DigitalOcean** e est�
 * **Segurança:** SSL/HTTPS via Certbot
 
 ### 🔗 Link do Projeto:
-Você pode acessar a agenda online aqui: [https://magnovgomes.me](https://magnovgomes.me)
+Você pode acessar a agenda online aqui: [https://agenda.magnovgomes.me/]
 
 ---
 *Projeto desenvolvido por Magno Vargas Gomes como parte dos estudos de Ciência da Computação.*
